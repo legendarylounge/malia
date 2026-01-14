@@ -39,6 +39,6 @@ MIT License – siehe [LICENSE](LICENSE)
 
 1. Repository klonen:  
    ```bash
-   git clone https://github.com/legendarylounge/malia.git
+   git clone https://github.com/legendarylounge/Malia.git
 
 
