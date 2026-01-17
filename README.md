@@ -1,4 +1,5 @@
 # Malia 🤖💖
+(Comming Soon)
 
 **Malia** ist ein Discord-Bot mit Spaßfunktionen und nützlichen Server-Tools.  
 Der Bot ist modular aufgebaut, sodass jede Funktion in den passenden Ordnern organisiert ist.
